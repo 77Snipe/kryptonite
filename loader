@@ -5,4 +5,4 @@ if game.PlaceId ~= ALLOWED_PLACE_ID then
 	return
 end
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/77Snipe/game-loader/refs/heads/main/protected.lua.txt"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/77Snipe/game-loader/refs/heads/main/flee%20the%20facility"))()
