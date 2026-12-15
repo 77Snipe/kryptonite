@@ -1,6 +1,4 @@
-local ALLOWED_PLACE_ID = 372226183
-
-if game.PlaceId == ALLOWED_PLACE_ID then
+if workspace:FindFirstChild("FTFLobby") then
 	loadstring(game:HttpGet("https://raw.githubusercontent.com/77Snipe/game-loader/refs/heads/main/ftf"))()
 else
 	print("invalid game place")
