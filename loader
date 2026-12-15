@@ -1,8 +1,7 @@
 local ALLOWED_PLACE_ID = 372226183
 
-if game.PlaceId ~= ALLOWED_PLACE_ID then
+if game.PlaceId == ALLOWED_PLACE_ID then
+	-- rest of your script goes here
+else
 	print("invalid game place")
-	return
 end
-
-loadstring(game:HttpGet("https://raw.githubusercontent.com/77Snipe/game-loader/refs/heads/main/fleethefacility"))()
