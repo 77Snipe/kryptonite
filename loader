@@ -1,5 +1,0 @@
-if workspace:FindFirstChild("FTFLobby") then
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/77Snipe/game-loader/refs/heads/main/FleeTheFacility"))()
-else
-	print("invalid game place")
-end
